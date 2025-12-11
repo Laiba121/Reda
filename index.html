@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Home Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.css" integrity="sha512-wR4oNhLBHf7smjy0K4oqzdWumd+r5/+6QO/vDda76MW5iug4PT7v86FoEkySIJft3XA0Ae6axhIvHrqwm793Nw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.css" integrity="sha512-6lLUdeQ5uheMFbWm3CP271l14RsX1xtx+J5x2yeIDkkiBpeVTNhTqijME7GgRKKi6hCqovwCoBTlRBEC20M8Mg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<body>
+
+  <!-- Hero Section -->
+<header class="hero">
+   <!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="img/logo1.png" alt="Reda Logo">
+  </div>
+
+  <!-- Hamburger Menu -->
+  <div class="menu-toggle" id="menu-toggle">
+    ☰
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Buy</a></li>
+    <li><a href="#">Sell</a></li>
+    <li><a href="#">Build</a></li>
+    <li><a href="#">Team</a></li>
+  </ul>
+
+  <a href="#" class="contact-btn">Contact Us <span id="right-arrow">&#8594;</span></a>
+</nav>
+
+<script>
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", () => {
+  navLinks.classList.toggle("show");
+
+  if (navLinks.classList.contains("show")) {
+    menuToggle.textContent = "✖";
+  } else {
+    menuToggle.textContent = "☰";
+  }
+});
+
+</script>
+
+    <div class="hero-content">
+        <div class="hero-text">
+        <h1>The Reda Sales <br>Team at <br>Keller Williams</h1>
+        <p>Your trusted team for all things real estate.</p>
+</div>
+        <div class="search-bar">
+            <div class="search-field">
+                <i class="fa fa-search"></i>
+                <input type="text" placeholder="Street, City, State, Zip or keyword">
+            </div>
+            <div class="search-field dropdown">
+                <span>All Statuses</span>
+                  <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="search-field dropdown">
+                <span>All Cities</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="search-field dropdown">
+                <span>All Zipcodes</span>
+                 <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <button class="search-btn">Search</button>
+        </div>
+    </div>
+</header>
+
+
+  <!-- About Section -->
+<section class="about">
+  <div class="about-text">
+    <h2>The Reda<span> Sales</span></h2>
+    <p class="intro">
+      <strong>At The Reda Sales Team</strong>, we're your one-stop
+      destination for all things real estate. Partnered with a top builder, 
+      we offer a diverse range of new construction homes tailored to your needs. 
+      But that's not all – we also specialize in selling existing homes, ensuring 
+      you find the perfect fit, whether it's brand new or has a bit of history.
+    </p>
+    <p class="para2">
+      With our expert guidance and personalized approach, we're here to make your 
+      home-buying journey seamless and stress-free.
+    </p>
+  </div>
+  <div class="about-video">
+    <video controls poster="img/about1.jpg" class="video-frame">
+      <source src="your-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+</section>
+
+
+<section class="homes">
+  <h2>Available <span>Homes</span></h2>
+
+  <!-- Add "responsive" class for Slick -->
+  <div class="home-cards responsive">
+    
+    <div class="card">
+      <div class="card-image">
+        <img src="img/house1.webp" alt="House">
+        <span class="badge featured">FEATURED</span>
+        <span class="badge sale">FOR SALE</span>
+      </div>
+      <div class="card-body">
+        <h3>$250,000</h3>
+        <p class="details">3 Bedrooms , 2 Bathrooms , 1800 Sqft , House , For Sale</p>
+        <p class="address">1828 Spindrift Dr La Jolla, CA 92037</p>
+        <div class="card-footer">
+          <span class="agent">Blair Owens</span>
+          <button class="view-btn">View</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-image">
+        <img src="img/house2.webp" alt="House">
+        <span class="badge featured">FEATURED</span>
+        <span class="badge sale">FOR SALE</span>
+      </div>
+      <div class="card-body">
+        <h3>$250,000</h3>
+        <p class="details">3 Bedrooms , 2 Bathrooms , 1800 Sqft , House , For Sale</p>
+        <p class="address">1828 Spindrift Dr La Jolla, CA 92037</p>
+        <div class="card-footer">
+          <span class="agent">Blair Owens</span>
+          <button class="view-btn">View</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-image">
+        <img src="img/house3.webp" alt="House">
+        <span class="badge featured">FEATURED</span>
+        <span class="badge sale">FOR SALE</span>
+      </div>
+      <div class="card-body">
+        <h3>$250,000</h3>
+        <p class="details">3 Bedrooms , 2 Bathrooms , 1800 Sqft , House , For Sale</p>
+        <p class="address">1828 Spindrift Dr La Jolla, CA 92037</p>
+        <div class="card-footer">
+          <span class="agent">Blair Owens</span>
+          <button class="view-btn">View</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-image">
+        <img src="img/house4.jfif" alt="House">
+        <span class="badge featured">FEATURED</span>
+        <span class="badge sale">FOR SALE</span>
+      </div>
+      <div class="card-body">
+        <h3>$250,000</h3>
+        <p class="details">3 Bedrooms , 2 Bathrooms , 1800 Sqft , House , For Sale</p>
+        <p class="address">1828 Spindrift Dr La Jolla, CA 92037</p>
+        <div class="card-footer">
+          <span class="agent">Blair Owens</span>
+          <button class="view-btn">View</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Pagination / Arrows -->
+  <div class="pagination">
+    <button id="backBtn" class="card-arrows">&#8592;</button>
+    <span>1/25</span>
+    <button id="nextBtn" class="card-arrows">&#8594;</button>
+  </div>
+</section>
+
+
+<section class="services">
+  <div class="services-container">
+    <div class="services-header">
+      <h2>Featured <span>Services</span></h2>
+      <button class="services-btn">Contact Us</button>
+    </div>
+
+  <div class="service-columns">
+    <!-- Buyer Services -->
+    <div class="service-card">
+      <div class="icon-title">
+         <img  class="icon"src="img/service2-removebg-preview.png" alt="">
+        <h3><span class="highlight">Buyer</span> Services</h3>
+      </div>
+      <div class="tags">
+        <span>Market expertise</span>
+        <span>Property search</span>
+        <span>Property tours</span>
+        <span>Negotiation</span>
+        <span>Contract management</span>
+        <span>Professional network</span>
+        <span>Guidance & post sale support</span>
+      </div>
+    </div>
+
+    <!-- Seller Services -->
+    <div class="service-card">
+      <div class="icon-title">
+        <img class="icon" src="img/service3-removebg-preview.png" alt="">
+        <h3><span class="highlight">Seller</span> Services</h3>
+      </div>
+      <div class="tags">
+        <span>Market analysis</span>
+        <span>Property preparation</span>
+        <span>Marketing & advertising</span>
+        <span>Showings & open houses</span>
+        <span>Negotiation</span>
+        <span>Contract management</span>
+        <span>Coordination of inspections and appraisals</span>
+        <span>Post sale support</span>
+      </div>
+    </div>
+
+    <!-- Building Process -->
+    <div class="service-card">
+      <div class="icon-title">
+        <img class="icon" src="img/service4.png" alt="">
+        <h3><span class="highlight">Assistance with</span> Building Process</h3>
+      </div>
+      <div class="tags">
+        <span>Builder selection</span>
+        <span>Neighborhood & lot selection</span>
+        <span>Customization options</span>
+        <span>Contract negotiation</span>
+        <span>Construction monitoring</span>
+        <span>Inspections & walkthroughs</span>
+        <span>Closing assistance</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="comment">
+  <p>
+    Our seasoned real estate team excels in every facet of real estate, whether it's crafting personalized homes, showcasing existing properties or guiding buyers to their perfect home.
+  </p>
+  <div class="quote-icon">&#8220;</div>
+</section>
+
+
+   <section class="testimonials">
+  <h2>What People <span>Say</span></h2>
+
+  <div class="testimonial-card">
+    <div class="avatar">
+      <img src="img/beast.jpg" alt="Person">
+    </div>
+    <p class="quote">
+      My family and I just moved to Clarksville from Ohio and Jennifer with The Reda Sales Team at Keller Williams 
+      was our agent/life coach through this life changing adventure. Honestly, could not have picked a more capable, 
+      passionate, and patient guide for this daunting task of picking everything up and moving half way across the country. 
+      Especially in this market. I lost count of how many houses she virtually walked through for us. The whole time describing, 
+      in detail, how each room of each house would meet or lack our specific family's needs. 
+      It’s so hard buying a house SIGHT UNSEEN from three states away unless you can find somebody who is fervent 
+      about making your family happy above all else. Could not be happier with my decision to work with Jennifer. 
+      Thank you so much for everything.
+    </p>
+    <div class="author">
+      <strong>The Kleins</strong><br>
+      <span>CEO, HomeDesigns</span>
+    </div>
+  </div>
+
+  <div class="testimonial-pagination">
+    <button class="arrow left">&#8592;</button>
+    <span>1/4</span>
+    <button class="arrow right">&#8594;</button>
+  </div>
+</section>
+
+
+   <section class="team">
+    <div class="all-team">
+  <div class="team-header">
+    <h2>Meet the <span>Team</span></h2>
+    <div class="team-arrows">
+      <button class="arrow left">&#8592;</button>
+      <button class="arrow right">&#8594;</button>
+    </div>
+  </div>
+
+  <div class="team-members slider">
+    <div class="member-card">
+      <img src="img/team1.webp" alt="Stacy Williams">
+      <h3>Stacy <span>Williams</span></h3>
+      <p class="role">Broker,REALTOR<i>&reg;</i></p>
+      <div class="icons">
+        <button><i class="fas fa-mobile-alt"></i></button>
+        <button><i class="far fa-envelope"></i></button>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img src="img/team2.jpg" alt="Kara Bond">
+      <h3>Kara <span>Bond</span></h3>
+      <p class="role">REALTOR<i>&reg;</i></p>
+      <div class="icons">
+        <button><i class="fas fa-mobile-alt"></i></button>
+        <button><i class="far fa-envelope"></i></button>
+      </div>
+    </div>
+
+    <div class="member-card">
+      <img src="img/team3.jpg" alt="Michael Hagewood">
+      <h3>Michael <span>Hagewood</span></h3>
+      <p class="role">REALTOR<i>&reg;</i></p>
+      <div class="icons">
+        <button><i class="fas fa-mobile-alt"></i></button>
+        <button><i class="far fa-envelope"></i></button>
+      </div>
+    </div>
+
+       <div class="member-card">
+      <img src="img/team5.png" alt="Michael Hagewood">
+      <h3>Sheldon <span>Mayfair</span></h3>
+      <p class="role">REALTOR<i>&reg;</i></p>
+      <div class="icons">
+        <button><i class="fas fa-mobile-alt"></i></button>
+        <button><i class="far fa-envelope"></i></button>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<section class="benefits">
+  <h2>Key <span>Benefits</span></h2>
+
+  <div class="benefit-grid">
+    <div class="benefit-card">
+      <div class="icon">
+        <img src="img/benefit1.svg" alt="">
+      </div>
+      <h3>Expertise Across <br><span>the Board</span></h3>
+      <p>
+     The Reda Sales Team at Keller Williams brings a wealth of expertise to the table, covering all aspects of real estate transactions. Whether you’re buying, selling, building or investing, our team is equipped with the knowledge and experience to guide you through every step of the process.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="icon">
+        
+     <img src="img/benefit2-removebg-preview.png" alt="">
+      </div>
+      <h3>Comprehensive <br><span>Listing Services</span></h3>
+      <p>
+     When selling your home, our team goes above and beyond to showcase its unique features and maximize its market potential. With strategic marketing tactics and a personalized approach, we help you achieve the best possible outcome in the shortest amount of time.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="icon">
+        
+     <img src="img/benefit3.png" alt="">
+      </div>
+      <h3>Exclusive Access to <br><span>New Construction</span></h3>
+      <p>
+  Partnered with one of the top builders in Montgomery County, we provide exclusive access to new construction homes, offering you a diverse range of options to suit your preferences and budget. From completed spec builds to pre-construction deals, we ensure you find the perfect home tailored to your needs.
+      </p>
+    </div>
+
+    <div class="benefit-card">
+      <div class="icon">
+        
+     <img src="img/benefit4-removebg-preview.png" alt="">
+      </div>
+      <h3>Personalized <br><span>Client Care</span></h3>
+      <p>
+       At The Reda Sales Team, we prioritize personalized client care above all else. From the initial consultation to closing day and beyond, we’re dedicated to understanding your specific needs and goals, providing tailored solutions and unwavering support every step of the way.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+ <section class="faq-section">
+    <div class="faq-left">
+      <h2><span>Frequently</span><br><strong>Asked Questions</strong></h2>
+      <button class="question-btn">Contact Us</button>
+    </div>
+
+    <div class="faq-right">
+      <div class="faq-item active">
+        <div class="faq-question">
+         <div class="question"> <span>01</span> How do I get started with the home buying process?</div>
+          <button class="toggle-btn">−</button>
+        </div>
+        
+        <div class="faq-answer">
+          <hr style="background-color:#ffdede; height: 1px;">
+          Getting started with the home buying process is easy! The first step is to speak with one of our experienced real estate agents who will guide you through the process and help you understand your options.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+         <div class="question"><span>02</span> How do I determine my budget for buying a home?</div> 
+          <button class="toggle-btn">+</button>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+         <div class="question"> <span>03</span> What are the benefits of working with a real estate agent when buying or selling a home?</div>
+          <button class="toggle-btn">+</button>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <div class="question"><span>04</span> What steps should I take to prepare my home for sale?</div>
+          <button class="toggle-btn">+</button>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <div class="question"><span>05</span> How is the listing price of my home determined?</div>
+          <button class="toggle-btn">+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const faqs = document.querySelectorAll('.faq-item');
+
+    faqs.forEach(faq => {
+      faq.querySelector('.toggle-btn').addEventListener('click', () => {
+        faqs.forEach(f => {
+          if (f !== faq) {
+            f.classList.remove('active');
+            f.querySelector('.toggle-btn').textContent = '+';
+          }
+        });
+        faq.classList.toggle('active');
+        const isActive = faq.classList.contains('active');
+        faq.querySelector('.toggle-btn').textContent = isActive ? '−' : '+';
+      });
+    });
+  </script>
+
+  <section class="cta-box">
+  <div class="cta-content">
+    <div class="cta-icon">
+      <img src="img/connect.png" alt="">
+    </div>
+    <p class="cta-text">
+      The Reda Sales Team is committed to our clients above all else. We don’t just see you as another transaction;
+      we see you as a partner on a journey to achieve your real estate goals.
+    </p>
+    <button class="cta-btn">Let's conect</button>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <!-- Left Column -->
+    <div class="footer-left">
+      <img src="img/logo1.png" alt="Reda Sales Team Logo" class="footer-logo">
+      <p class="footer-description">
+        The Reda Sales Team is committed to our clients above all else. We don’t just see you as another transaction; we see you as a partner on a journey to achieve your real estate goals.
+      </p>
+      <p class="footer-license">Brokerage TN License # 265348</p>
+    </div>
+
+    <!-- Middle Column: Quick Links -->
+    <div class="footer-links">
+      <div class="links-head">
+        <p>QUICK LINKS</p>
+        </div>
+        <div class="links-list">
+          <div class="column1">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Buy</a></li>
+          <li><a href="#">Sell</a></li>
+          <li><a href="#">Our Team</a></li>
+        </ul>
+        </div>
+      <div class="column2">
+        <ul>
+          <li><a href="#">Build</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    </div>
+
+    <!-- Right Column: Buttons -->
+    <div class="footer-buttons">
+      <a href="#" class="footer-btn">Search Homes <span>→</span></a>
+      <a href="#" class="footer-btn">Home Value <span>→</span></a>
+    </div>
+  </div>
+
+  <hr class="footer-divider" />
+
+  <div class="footer-bottom">
+    <p>Copyright © 2024. <a href="https://thereda.com" target="_blank">thereda.com</a></p>
+  </div>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+
+<script>
+$(document).ready(function(){
+  $('.responsive').slick({
+    dots: false,
+    infinite: false,
+    speed: 300,
+    slidesToShow: 3.25, /* show 3 cards in one row (adjust as needed) */
+    slidesToScroll: 1,
+    prevArrow: $('#backBtn'),
+    nextArrow: $('#nextBtn'),
+    responsive: [
+      {
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 2
+        }
+      },
+      {
+        breakpoint: 600,
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1
+        }
+      }
+    ]
+  });
+});
+</script>
+
+<script>
+$(document).ready(function(){
+  $('.slider').slick({
+    dots: false,
+    infinite: false,
+    speed: 300,
+    slidesToShow: 3.45, /* show 3 cards in one row (adjust as needed) */
+    slidesToScroll: 1,
+    prevArrow: $('.arrow.left'),
+    nextArrow: $('.arrow.right'),
+    responsive: [
+      {
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 2
+        }
+      },
+      {
+        breakpoint: 600,
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1
+        }
+      }
+    ]
+  });
+});
+</script>
+
+
+
+</body>
+</html>
